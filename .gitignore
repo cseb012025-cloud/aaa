@@ -34,3 +34,5 @@ build/
 .codespaces/shared/.env-secrets
 .codespaces/shared/.user-secrets.json
 .codespaces/shared/user-secrets-envs.json
+.vercel
+.env*
