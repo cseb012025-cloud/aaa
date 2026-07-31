@@ -27,6 +27,12 @@ const app = express();
 app.disable('x-powered-by');
 app.use(express.static(CLIENT_DIR));
 
+// Serve the default browser favicon path explicitly so requests to
+// /favicon.ico do not 404 even though the asset lives under client/assets.
+app.get('/favicon.ico', (req, res) => {
+  res.sendFile(path.join(CLIENT_DIR, 'assets', 'favicon.ico'));
+});
+
 // Friendly explicit routes (static middleware already covers these, but
 // this keeps behavior obvious and deploy-target agnostic).
 app.get('/', (req, res) => res.sendFile(path.join(CLIENT_DIR, 'index.html')));
