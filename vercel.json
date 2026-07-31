@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/", "destination": "/client/index.html" },
+    { "source": "/index.html", "destination": "/client/index.html" },
+    { "source": "/room", "destination": "/client/room.html" },
+    { "source": "/room.html", "destination": "/client/room.html" },
+    { "source": "/favicon.ico", "destination": "/client/assets/favicon.ico" },
+    { "source": "/(.*)", "destination": "/client/$1" }
+  ]
+}
